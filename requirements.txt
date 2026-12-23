@@ -1,0 +1,4 @@
+py-tgcalls[pyrogram]==3.0.1
+yt-dlp>=2026.1.0
+python-dotenv>=1.0.0
+tgcrypto>=1.2.5
